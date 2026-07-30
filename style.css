@@ -1,0 +1,120 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background gradasi pink putih */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffd6e7, #fff5fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Tulip di bagian atas */
+.tulips {
+  position: fixed;
+  top: 15px;
+  font-size: 28px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Animasi tulip */
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Card utama */
+.container {
+  width: 100%;
+  max-width: 700px;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 0 30px rgba(255,105,180,0.35);
+  animation: glow 2s infinite alternate;
+}
+
+/* Efek glow */
+@keyframes glow {
+  from {
+    box-shadow: 0 0 20px rgba(255,182,193,0.4);
+  }
+  to {
+    box-shadow: 0 0 35px rgba(255,105,180,0.7);
+  }
+}
+
+/* Menyembunyikan elemen */
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #ff4f8b;
+}
+
+p {
+  color: #555;
+  line-height: 1.8;
+}
+
+.info {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.6);
+}
+
+.letter {
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 18px 0;
+  border-radius: 12px;
+  border: 2px solid #ffc2d8;
+  outline: none;
+}
+
+/* Tombol */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff7eb3, #ffb6d9);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(255,105,180,0.5);
+}
+
+.quiz {
+  margin-top: 30px;
+}
+
+.question {
+  margin: 20px 0;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+  color: #444;
+}

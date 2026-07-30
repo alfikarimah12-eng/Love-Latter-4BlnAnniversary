@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anniversary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Dekorasi tulip -->
+  <div class="tulips">
+    🌷 🌷 🌷 🌷 🌷
+  </div>
+
+  <!-- Halaman password -->
+  <div class="container" id="loginBox">
+    <h1>Anniversary</h1>
+    <p>Masukkan password (tanggal jadian)</p>
+
+    <input type="password" id="password" placeholder="Contoh: 06 April 2026" />
+    <button onclick="checkPassword(06042026)">Buka Surat 💌</button>
+  </div>
+
+  <!-- Halaman utama -->
+  <div class="container hidden" id="mainBox">
+
+    <h1>Happy Anniversary 🤍</h1>
+
+    <div class="info">
+      <p><strong>Nama Pengirim:</strong> Alfi</p>
+      <p><strong>Nama Penerima:</strong> Mhura</p>
+      <p><strong>Tanggal Jadian:</strong> 06 April 2026</p>
+    </div>
+
+    <div class="letter">
+      <h2>Untuk Mhura 💖</h2>
+
+      <p>Selamat anniversary yang keempat, sayang. 🤍</p>
+
+      <p>Empat bulan. Seratus dua puluh tiga hari. Mungkin bagi sebagian orang itu hanyalah angka yang belum terlalu besar. Namun bagiku, setiap harinya menyimpan begitu banyak cerita, tawa, pelajaran, dan rasa syukur karena dipertemukan denganmu.</p>
+
+      <p>Terima kasih karena telah membuat hari-hariku menjadi lebih berwarna. Terima kasih atas kesabaranmu, perhatianmu, candaanmu, dan kasih sayangmu yang selalu membuatku merasa dicintai. Bersamamu, aku belajar bahwa cinta yang tulus bukanlah tentang hubungan yang sempurna, melainkan tentang seseorang yang tetap memilih tinggal, mendengarkan, memahami, dan terus berjuang bersama.</p>
+
+      <p>Terima kasih telah menjadi rumah yang selalu membuatku merasa aman. Tempatku pulang setelah hari yang melelahkan, dan tempat yang membuatku percaya bahwa hubungan yang sehat, tulus, dan saling mendewasakan benar-benar ada.</p>
+
+      <p>Terima kasih telah memilihku selama seratus dua puluh tiga hari terakhir.</p>
+
+      <p>Dan jika esok, lusa, tahun depan, atau puluhan tahun lagi aku masih diberi kesempatan untuk memilih, maka jawabanku akan tetap sama.</p>
+
+      <p><strong>Aku akan selalu memilihmu.</strong></p>
+
+      <p>With all my love,</p>
+      <p><strong>Alfi ❤️</strong></p>
+    </div>
+
+    <!-- Quiz -->
+    <div class="quiz">
+      <h2>Quiz Anniversary 🌷</h2>
+
+      <div class="question">
+        <p>1. Kapan kita jadian?</p>
+        <label><input type="radio" name="q1" value="true" /> 6 April 2026</label>
+      </div>
+
+      <div class="question">
+        <p>2. Anniversary ini yang ke berapa?</p>
+        <label><input type="radio" name="q2" value="true" /> 4 Bulan</label>
+      </div>
+
+      <div class="question">
+        <p>3. Siapa yang paling cantik?</p>
+        <label><input type="radio" name="q3" value="true" /> Calon istri mhura</label><br>
+        <label><input type="radio" name="q3" value="true" /> Alfi</label><br>
+        <label><input type="radio" name="q3" value="false" /> Kucing 😆</label>
+      </div>
+
+      <button onclick="checkQuiz()">Kirim Jawaban 💖</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
